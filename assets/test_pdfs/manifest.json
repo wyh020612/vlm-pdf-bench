@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-04-29",
+  "samples": [
+    {
+      "id": "math_formula",
+      "file": "sample1_math.pdf",
+      "category": "数学/物理 · 公式密集",
+      "title": "Lecture Notes on General Relativity (Carroll, 1997)",
+      "source_url": "https://arxiv.org/pdf/gr-qc/9712019",
+      "pages_used": 2,
+      "pages_total": 238,
+      "trim_range": "p1-p2",
+      "has_text_layer": true,
+      "test_focus": "LaTeX 公式还原、张量符号、希腊字母、上下标",
+      "sha256": "d1403f95f5c3f99e0cda5fdc936e8704a340f6818796e051e2304cd4ee205a5e"
+    },
+    {
+      "id": "handwritten_scan",
+      "file": "sample2_handwritten.pdf",
+      "category": "手写笔记 · 真扫描",
+      "title": "Newton's Chemical Notebook (~1660-1727)",
+      "source_url": "https://archive.org/download/sirisaacnewtons00newt/sirisaacnewtons00newt.pdf",
+      "pages_used": 2,
+      "pages_total": 10,
+      "trim_range": "p1-p2",
+      "has_text_layer": true,
+      "text_layer_quality": "low (Internet Archive auto-OCR with handwriting noise)",
+      "test_focus": "手写英文/拉丁文识别、墨迹和涂改、页面老化噪点",
+      "sha256": "b892e237b9fb2d30856b3e7bc5a9d33a88d64c98c2dfd2af4ed5faaa3ce50a86"
+    },
+    {
+      "id": "bis_qreport",
+      "file": "sample3_charts.pdf",
+      "category": "金融报告 · 表格 + 图表",
+      "title": "BIS Quarterly Review (2024-12)",
+      "source_url": "https://www.bis.org/publ/qtrpdf/r_qt2412.pdf",
+      "pages_used": 2,
+      "pages_total": 96,
+      "trim_range": "p1-p2",
+      "has_text_layer": true,
+      "test_focus": "复杂三线表、折线图、柱状图、跨页表脚注",
+      "sha256": "39ce944d56d05be6644dd8af9fba780cd2e6b597290c7ebd01c4093c3a88f761"
+    },
+    {
+      "id": "mckinsey_charts",
+      "file": "sample4_charts.pdf",
+      "category": "咨询研报 · 图表为主",
+      "title": "McKinsey Global Institute: 2025 in Charts",
+      "source_url": "https://argaamplus.s3.amazonaws.com/25e0a7ad-3af6-4869-83c9-3841cc15f094.pdf",
+      "pages_used": 2,
+      "pages_total": 24,
+      "trim_range": "p1-p2",
+      "has_text_layer": true,
+      "test_focus": "信息图、图表 caption、数据标签、配色辨识",
+      "sha256": "0741af1ef032db3afc0f13a166bfa38140616dab4493af15e3633c05975e38a5"
+    },
+    {
+      "id": "ping_an_zh",
+      "file": "sample5_zh.pdf",
+      "category": "中文年报 · 文字 + 表格",
+      "title": "中国平安 2022 年年度报告摘要",
+      "source_url": "https://file.finance.qq.com/finance/hs/pdf/2023/03/16/1216129509.PDF",
+      "pages_used": 2,
+      "pages_total": 20,
+      "trim_range": "p1-p2",
+      "has_text_layer": true,
+      "test_focus": "中文长文本、千分位数字、A 股专有名词、跨栏排版",
+      "sha256": "0508707265544b6fe7e359775ffa23be1b04e339c9b5626616e378d55e35a4e0"
+    }
+  ],
+  "models_under_test": [
+    {
+      "provider": "OpenAI",
+      "model": "gpt-5.5",
+      "released": "2026-04-23",
+      "base_url": "https://api.openai.com/v1",
+      "token_param": "max_completion_tokens"
+    },
+    {
+      "provider": "Google",
+      "model": "gemini-3.1-pro-preview",
+      "released": "2026-04",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "token_param": "max_tokens"
+    },
+    {
+      "provider": "ByteDance",
+      "model": "doubao-seed-2-0-pro-260215",
+      "released": "2026-02-15",
+      "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+      "token_param": "max_tokens"
+    },
+    {
+      "provider": "Alibaba",
+      "model": "qwen3-vl-plus-2025-12-19",
+      "released": "2025-12-19",
+      "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+      "token_param": "max_tokens"
+    }
+  ],
+  "scoring_dimensions": [
+    {
+      "key": "text_accuracy",
+      "label": "文字准确",
+      "max": 5,
+      "method": "char-level similarity vs ground truth"
+    },
+    {
+      "key": "formula_recovery",
+      "label": "公式还原",
+      "max": 5,
+      "method": "presence of LaTeX-like math notation, manual review"
+    },
+    {
+      "key": "table_recovery",
+      "label": "表格还原",
+      "max": 5,
+      "method": "markdown pipe-table structure vs source"
+    },
+    {
+      "key": "chart_understanding",
+      "label": "图表理解",
+      "max": 5,
+      "method": "presence + accuracy of chart caption / extracted data"
+    },
+    {
+      "key": "speed_cost",
+      "label": "速度/成本",
+      "max": 5,
+      "method": "latency normalized + token cost (output token equivalent yuan/page)"
+    }
+  ],
+  "notes": [
+    "All 4 models accessed via OpenAI-compatible chat.completions API",
+    "PDF input: each page rendered to PNG (200 dpi) and sent as inline base64 image_url, all pages in one request",
+    "Same prompt across all models for fair comparison",
+    "Chinese (sample 5) tests cross-language transfer; gpt-5.5 / gemini-3.1 trained on multilingual"
+  ]
+}

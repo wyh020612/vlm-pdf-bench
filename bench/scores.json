@@ -1,0 +1,196 @@
+{
+  "scores": [
+    {
+      "model": "gpt-5.5",
+      "sample": "math_formula",
+      "text_accuracy": 3.83,
+      "formula_recovery": 0.0,
+      "table_recovery": -1.0,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.87
+    },
+    {
+      "model": "gpt-5.5",
+      "sample": "handwritten_scan",
+      "text_accuracy": 0.0,
+      "formula_recovery": -1.0,
+      "table_recovery": -1.0,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.7
+    },
+    {
+      "model": "gpt-5.5",
+      "sample": "bis_qreport",
+      "text_accuracy": 2.4,
+      "formula_recovery": -1.0,
+      "table_recovery": 0.53,
+      "chart_understanding": 0.56,
+      "speed_cost": 4.92
+    },
+    {
+      "model": "gpt-5.5",
+      "sample": "mckinsey_charts",
+      "text_accuracy": 5.0,
+      "formula_recovery": -1.0,
+      "table_recovery": -1.0,
+      "chart_understanding": 0.0,
+      "speed_cost": 4.88
+    },
+    {
+      "model": "gpt-5.5",
+      "sample": "ping_an_zh",
+      "text_accuracy": 4.7,
+      "formula_recovery": -1.0,
+      "table_recovery": 2.63,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.82
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "sample": "math_formula",
+      "text_accuracy": 5.0,
+      "formula_recovery": 0.0,
+      "table_recovery": -1.0,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.71
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "sample": "handwritten_scan",
+      "text_accuracy": 0.0,
+      "formula_recovery": -1.0,
+      "table_recovery": -1.0,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.95
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "sample": "bis_qreport",
+      "text_accuracy": 3.69,
+      "formula_recovery": -1.0,
+      "table_recovery": 0.92,
+      "chart_understanding": 0.56,
+      "speed_cost": 4.87
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "sample": "mckinsey_charts",
+      "text_accuracy": 5.0,
+      "formula_recovery": -1.0,
+      "table_recovery": -1.0,
+      "chart_understanding": 0.0,
+      "speed_cost": 4.88
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "sample": "ping_an_zh",
+      "text_accuracy": 4.79,
+      "formula_recovery": -1.0,
+      "table_recovery": 2.63,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.33
+    },
+    {
+      "model": "doubao-seed-2-0-pro-260215",
+      "sample": "math_formula",
+      "text_accuracy": 5.0,
+      "formula_recovery": 0.0,
+      "table_recovery": -1.0,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.33
+    },
+    {
+      "model": "doubao-seed-2-0-pro-260215",
+      "sample": "handwritten_scan",
+      "text_accuracy": 0.0,
+      "formula_recovery": -1.0,
+      "table_recovery": -1.0,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.88
+    },
+    {
+      "model": "doubao-seed-2-0-pro-260215",
+      "sample": "bis_qreport",
+      "text_accuracy": 4.79,
+      "formula_recovery": -1.0,
+      "table_recovery": 0.0,
+      "chart_understanding": 0.0,
+      "speed_cost": 4.87
+    },
+    {
+      "model": "doubao-seed-2-0-pro-260215",
+      "sample": "mckinsey_charts",
+      "text_accuracy": 5.0,
+      "formula_recovery": -1.0,
+      "table_recovery": -1.0,
+      "chart_understanding": 0.0,
+      "speed_cost": 4.47
+    },
+    {
+      "model": "doubao-seed-2-0-pro-260215",
+      "sample": "ping_an_zh",
+      "text_accuracy": 4.89,
+      "formula_recovery": -1.0,
+      "table_recovery": 2.63,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.11
+    },
+    {
+      "model": "qwen3-vl-plus-2025-12-19",
+      "sample": "math_formula",
+      "text_accuracy": 5.0,
+      "formula_recovery": 0.0,
+      "table_recovery": -1.0,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.92
+    },
+    {
+      "model": "qwen3-vl-plus-2025-12-19",
+      "sample": "handwritten_scan",
+      "text_accuracy": 0.0,
+      "formula_recovery": -1.0,
+      "table_recovery": -1.0,
+      "chart_understanding": -1.0,
+      "speed_cost": 5.0
+    },
+    {
+      "model": "qwen3-vl-plus-2025-12-19",
+      "sample": "bis_qreport",
+      "text_accuracy": 2.73,
+      "formula_recovery": -1.0,
+      "table_recovery": 0.0,
+      "chart_understanding": 0.0,
+      "speed_cost": 5.0
+    },
+    {
+      "model": "qwen3-vl-plus-2025-12-19",
+      "sample": "mckinsey_charts",
+      "text_accuracy": 5.0,
+      "formula_recovery": -1.0,
+      "table_recovery": -1.0,
+      "chart_understanding": 0.0,
+      "speed_cost": 5.0
+    },
+    {
+      "model": "qwen3-vl-plus-2025-12-19",
+      "sample": "ping_an_zh",
+      "text_accuracy": 5.0,
+      "formula_recovery": -1.0,
+      "table_recovery": 1.97,
+      "chart_understanding": -1.0,
+      "speed_cost": 4.99
+    }
+  ],
+  "totals": {
+    "gpt-5.5": 14.7,
+    "gemini-3.1-pro-preview": 15.4,
+    "doubao-seed-2-0-pro-260215": 15.0,
+    "qwen3-vl-plus-2025-12-19": 15.1
+  },
+  "cost_per_model": {
+    "gpt-5.5": 0.5589,
+    "gemini-3.1-pro-preview": 0.2392,
+    "doubao-seed-2-0-pro-260215": 0.1818,
+    "qwen3-vl-plus-2025-12-19": 0.1089
+  }
+}
